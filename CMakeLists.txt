@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.1.0)
+cmake_minimum_required(VERSION 3.10)
 project(fcpw)
 
 option(FCPW_USE_ENOKI "Build enoki" ON)
